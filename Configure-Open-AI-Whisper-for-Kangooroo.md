@@ -1,10 +1,10 @@
-### Setup OpenAI Whisper
+### Setup OpenAI Whisper with Kangooroo to enable AudioCaptchaSolver module
 
 To setup the machine for OpenAI Whisper, I had to install `pip3` as well.
 Make sure to have Python 8+ install.
 
 Some steps to make OpenAI Whisper run:
--  install `ffmpeg`: `sudo apt install ffmpeg`
+-  install `ffmpeg`: `sudo apt install ffmpeg` for audio processing
 -  install whisper through command: `pip install -U openai-whisper`
   - Some troubleshooting that I did:
     - I got **OS out of space error** when trying to install `nvidia_cudnn_cu{version_number}-ppy3-none-manylinux1_x86_64.whl`. I followed the solution from [a discussion on github](https://github.com/openai/whisper/discussions/488). I looked for the exact version of nvidia_cudnn on pip repository and download the corresponding wheel
