@@ -1,0 +1,3 @@
+- [Chromedriver arguments](https://peter.sh/experiments/chromium-command-line-switches/)
+- [Google chrome policies](https://chromeenterprise.google/policies/)
+- [Chrome for testing](https://github.com/GoogleChromeLabs/chrome-for-testing): for getting chrome version and chromedriver veresion
